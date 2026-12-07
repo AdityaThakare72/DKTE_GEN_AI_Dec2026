@@ -1,0 +1,32 @@
+# Python 3.12 recommended:  uv venv --python 3.12  then  uv pip install -r requirements.txt
+
+# Day 1: LLM APIs, structured output, apps
+openai>=2.0,<4
+python-dotenv>=1.0
+pydantic>=2.7
+pypdf>=5.0
+streamlit>=1.40
+pandas>=2.0
+ipykernel>=6.29
+
+# Day 2: RAG and agents
+langchain>=1.0,<2
+langchain-core>=1.0,<2
+langchain-community>=0.4
+langchain-text-splitters>=1.0
+langchain-openai>=1.0,<2
+langchain-google-genai>=4.0,<5
+langchain-chroma>=1.0
+langgraph>=1.0,<2
+chromadb>=1.0
+faiss-cpu>=1.8
+docx2txt>=0.9
+beautifulsoup4>=4.12
+
+# Day 3: APIs and deployment
+fastapi>=0.115
+uvicorn[standard]>=0.30
+
+# Session 1 notebooks run on Colab. To run them locally, uncomment:
+# transformers>=5.0
+# torch
